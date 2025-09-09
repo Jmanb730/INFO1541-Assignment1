@@ -22,6 +22,7 @@ public final class CommissionEmployee extends Employee {
      * @param job String for the job title
      * @param r double for the commission rate
      */
+    @EmployeeObjects.EmployeeType (type = "Commission")
     public CommissionEmployee(String fn, String ln, int en, String dept, String job, double r)
     {
         super(fn, ln, en, dept, job, EmployeeType.COMMISSION);
